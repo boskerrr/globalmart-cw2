@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-23T04:57:27Z",
+  "model": "Microsoft Foundry: gpt-4.1-mini",
+  "prompt_version": "v1",
+  "source": "consumer_electronics_sales_data.csv",
+  "group": {
+    "category": "Smartphones",
+    "brand": "Samsung"
+  },
+  "record_ids": [
+    "5877",
+    "5879",
+    "5880",
+    "5919",
+    "5958",
+    "6013",
+    "6027",
+    "6030",
+    "6057",
+    "6107"
+  ],
+  "summary_context": "10 Samsung Smartphones records: price 373.15-2737.21 (mean 1642.83 currency units), mean satisfaction 2.40/5, 60% rated 1-2, purchase intent rate 50%.",
+  "aggregates": {
+    "record_count": 10,
+    "mean_price": 1642.83,
+    "min_price": 373.15,
+    "max_price": 2737.21,
+    "mean_satisfaction": 2.4,
+    "low_satisfaction_share": 0.6,
+    "purchase_intent_rate": 0.5
+  },
+  "validation": {
+    "passed": true,
+    "attempts": 1
+  },
+  "token_usage": {
+    "prompt": 977,
+    "completion": 181
+  },
+  "key_findings": [
+    "The average price of Samsung smartphones in this group is 1642.83 currency units, ranging from 373.15 to 2737.21.",
+    "User satisfaction is relatively low, with a mean rating of 2.4 out of 5 and 60% of ratings being 1 or 2.",
+    "Despite low satisfaction, purchase intent remains high at 50%, indicating strong interest or demand in this product group.",
+    "The wide price range includes both budget and premium models, with varying satisfaction scores across the spectrum."
+  ],
+  "evidence_fields": [
+    "category",
+    "brand",
+    "price",
+    "mean_price",
+    "min_price",
+    "max_price",
+    "satisfaction",
+    "mean_satisfaction",
+    "low_satisfaction_share",
+    "purchase_intent",
+    "purchase_intent_rate",
+    "record_count"
+  ],
+  "recommended_action": "Investigate the causes of low satisfaction to improve product quality or customer experience while leveraging high purchase intent to boost sales."
+}
